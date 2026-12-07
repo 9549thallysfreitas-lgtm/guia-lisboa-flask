@@ -1,0 +1,70 @@
+/* Estilos da página Editar Restaurante */
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  color: #333333;
+  background-color: #fffdf8;
+  border: 1px solid #ecd9bd;
+  border-radius: 10px;
+}
+
+h1 {
+  color: #7b341e;
+  text-align: center;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ecd9bd;
+  margin: 20px 0;
+}
+
+form p {
+  margin: 12px 0;
+}
+
+input[type="text"],
+select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px solid #ecd9bd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: 2px solid #c05621;
+  border-color: #c05621;
+}
+
+button {
+  background-color: #c05621;
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9c4221;
+}
+
+/* Ligação Cancelar */
+a {
+  margin-left: 12px;
+  color: #666666;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

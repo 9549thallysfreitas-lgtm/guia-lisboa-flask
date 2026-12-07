@@ -1,0 +1,119 @@
+/* Estilos da página Gestão de Restaurantes */
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333333;
+  background-color: #fffdf8;
+}
+
+h1 {
+  color: #7b341e;
+  text-align: center;
+}
+
+h2 {
+  color: #c05621;
+  margin-top: 20px;
+}
+
+nav {
+  background-color: #fdf4e7;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #ecd9bd;
+}
+
+nav b {
+  color: #7b341e;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ecd9bd;
+  margin: 20px 0;
+}
+
+a {
+  color: #c05621;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Formulário de inserção */
+form p {
+  margin: 10px 0;
+}
+
+input[type="text"],
+select {
+  padding: 8px 10px;
+  border: 1px solid #ecd9bd;
+  border-radius: 6px;
+  font-size: 15px;
+  min-width: 250px;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: 2px solid #c05621;
+  border-color: #c05621;
+}
+
+button {
+  background-color: #c05621;
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9c4221;
+}
+
+/* Tabela de restaurantes */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ecd9bd;
+}
+
+th {
+  background-color: #c05621;
+  color: #ffffff;
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid #ecd9bd;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fdf4e7;
+}
+
+/* Botões da coluna Ações */
+td a button {
+  background-color: #2b6cb0;
+}
+
+td a button:hover {
+  background-color: #1a4f85;
+}
+
+td form button {
+  background-color: #c53030;
+}
+
+td form button:hover {
+  background-color: #9b2c2c;
+}
